@@ -1,43 +1,41 @@
 body {
-   background: url ('img/860.jpeg');
-    font-family:bai jamjuree;
+  background: url('img/renderizacao-3d-do-fundo-de-textura-hexagonal_23-2150796421.avif');
+    font-family: bai jamjuree;
 }
 
-#container{
- display: flex;
-
+#container {
+     display: flex; 
 }
-.cartao{
-    margin:  1rem 1rem;
-    background-color: aqua;
+
+.cartao {
+    margin: 1rem 1rem;
+    background-color: rgb(251, 255, 0);
     height: 20rem;
     flex-grow: 1;
     flex-basis: calc(33% - 6rem);
-
 }
 
 .cartao__conteudo{
     background-color: var(--card-front-color);
-    text-align: center;
-    /* background-color: aquamarine;*/
-    height: 100%;
-    transform-style: preserve-3d;
-    transition: transform 300ms ease-in-out;
+     text-align: center;
+     height: 100%;
+   /*  background-color: aquamarine*/
+     transform-style: preserve-3d;
+     transition: transform 300ms ease-in-out;
 }
 
-.cartao__conteudo h3{
- background-color: rgb(255, 2, 149);
-text-align: left;
-padding: 00.5rem;
-position: absolute;
-margin: 0.6rem;
-border-radius: 0.6rem;
-font-size: 1vw;
-backface-visibility: hidden;
-
+.cartao__conteudo h3 {
+    background-color: rgb(0, 217, 255);
+    text-align: left;
+    padding: 00.5rem;
+    position: absolute;
+    margin: 0.6rem;
+    border-radius: 0.6rem;
+    font-size: 1vw;
+    backface-visibility:hidden;
 }
 
-.cartao__conteudo p{
+.cartao__conteudo p {
     margin-top: 1rem;
     padding: 1rem;
 }
@@ -47,13 +45,13 @@ backface-visibility: hidden;
 
 
 
-footer{
+footer {
     background-color: black;
     color: white;
     position: fixed;
     bottom: 0;
     width: 100%;
-    height:2rem ;
+    height: 2rem;
 }
 
 .cartao:hover .cartao__conteudo{
@@ -66,10 +64,9 @@ footer{
 
 .cartao__conteudo__resposta{
     color: var(--card-back-color);
-
 }
 
-.cartao__conteudo__pergunta
+.cartao__conteudo__pergunta,
 .cartao__conteudo__resposta{
     backface-visibility: hidden;
 }
@@ -89,8 +86,8 @@ footer{
 
 
 footer p {
- text-align: center ;
- font-size:0.6rem  ;
- margin-top:0.5rem;
+    text-align: center;
+    font-size: 0.6rem;
+    margin-top: 0.5rem;
 }
 
